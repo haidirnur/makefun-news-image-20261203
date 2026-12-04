@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/news-image-20261203/haidirnur/makefun-news-image-20261203/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
 [![reward](https://make.fun/badge/news-image-20261203/haidirnur/makefun-news-image-20261203/reward.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
 
-A single 1024×1024 image summing up the world's news of Wednesday 3 December 2026: 16 verified stories — Kim Jong Un's second day in China, India's all-night delimitation debate, the Fort Hood execution, Jensen Huang's Senate testimony, and more — as a dense newspaper front page with a world map, UTC timeline, numbers band and date check.
+The World in One Day — Thursday 3 December 2026: 40 dated, sourced world-news stories in one 1024×1024 image — 13 illustrated story cards, a world map with numbered pins, a UTC timeline, a date check, and a confidence badge on every story.
 
 ## Run it
 
